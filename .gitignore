@@ -1,0 +1,12 @@
+# Build output
+bin/
+obj/
+
+# User secrets / local config (keep secrets out of source control)
+appsettings.Development.json
+appsettings.local.json
+
+# Rider / VS
+.idea/
+.vs/
+*.user
